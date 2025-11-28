@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Arduino build / temp stuff (if it ever appears in project folder)
+*.tmp
+*.bak
+*.log
+
+# VS Code / IDE configs (if you use them)
+.vscode/
+.idea/
+
+# PlatformIO (if ever used)
+.pio/
+
+# Misc
+*.bin
+*.hex
+*.elf
+
+
