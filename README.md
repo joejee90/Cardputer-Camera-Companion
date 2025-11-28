@@ -15,24 +15,11 @@ It turns the Cardputer into a standalone planning and logging tool for hybrid sh
 
 ---
 
-## Hardware
-
-- M5Stack Cardputer (ESP32-S3)
-- microSD card (formatted FAT32)
-- Optional: custom remote shutter cable (see warning below)
+## Synchronise easily
 
 ---
 
-## Building / Flashing
-
-1. Install **Arduino IDE** (tested with 2.x).
-2. Install **M5Stack ESP32 support** via Boards Manager.
-3. Select **M5Stack Cardputer** as the board.
-4. Clone or download this repository into your Arduino sketch folder.
-5. Open `sketch_nov23a.ino` in Arduino IDE.
-   - Make sure `Landingscreen.ino` lives in the *same* sketch folder.
-6. Set the correct serial port for your Cardputer.
-7. Compile and upload.
+Text and audio notes are saved to the SD card as .txt and .wav files.
 
 ---
 
@@ -72,6 +59,27 @@ A few important points:
   - You use the remote shutter features **entirely at your own risk**.
 
 If you’re not already comfortable designing / checking the interface yourself, **do not** use the remote shutter or interval features with real hardware.
+
+---
+
+## Hardware
+
+- M5Stack Cardputer (ESP32-S3)
+- microSD card (formatted FAT32)
+- Optional: custom remote shutter cable (see warning below)
+
+---
+
+## Building / Flashing
+
+1. Install **Arduino IDE** (tested with 2.x).
+2. Install **M5Stack ESP32 support** via Boards Manager.
+3. Select **M5Stack Cardputer** as the board.
+4. Clone or download this repository into your Arduino sketch folder.
+5. Open `sketch_nov23a.ino` in Arduino IDE.
+   - Make sure `Landingscreen.ino` lives in the *same* sketch folder.
+6. Set the correct serial port for your Cardputer.
+7. Compile and upload.
 
 ---
 
